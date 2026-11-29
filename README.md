@@ -11,6 +11,16 @@ open-source work I made because I needed it.
 
 [![Tokscale Stats](https://tokscale.ai/api/embed/linhdmn/svg?tokens=compact&cost=compact)](https://tokscale.ai/u/linhdmn)
 
+## GitHub stats
+
+<!-- Cards by github-stats-extended. The languages card excludes repos last
+pushed before 2022 so it reflects current work, not old WordPress sites and
+university assignments. Edit the exclude_repo list to change what counts. -->
+
+| | |
+|:--:|:--:|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=linhdmn&show_icons=true&rank_icon=github&include_all_commits=true&show=prs_merged_percentage%2Cprs_reviewed&hide_border=true&theme=github_dark"><img alt="Linh Doan&#39;s GitHub stats" src="https://github-stats-extended.vercel.app/api?username=linhdmn&show_icons=true&rank_icon=github&include_all_commits=true&show=prs_merged_percentage%2Cprs_reviewed&hide_border=true"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=linhdmn&layout=compact&langs_count=8&hide_border=true&exclude_repo=BaConSau%2Ccpp-btree%2CPythonRacingGame%2CDDos%2CSplit_n_join_console%2Cdemo1%2Celu%2Chelloworld%2Csnack-game-c-%2Cfriendshipday-c%2Cportscanner%2Cshopping-cart%2Cptuw%2Cweek2_1412286%2CgoogleAPI%2C1412126_1412131_1412286_GoogleAPI%2Cpublic-api%2CBook_motor_system%2CTikTakToe%2CDACK_GAME%2CDACK_GAME_shooter%2Cbmpl-csnd%2Cbeginner-wordpress%2Csocta%2Cbmpl-wordpress%2Ci3-config%2Ci3-config-part2%2CBlockChain%2Cmy-workspace-packages%2Cdnlinh-my-blog%2Cvim-dotfile-env%2Cmycv%2Cdotfile%2Cthefullsnack-blog%2Cjoker-dev-blog&theme=github_dark"><img alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=linhdmn&layout=compact&langs_count=8&hide_border=true&exclude_repo=BaConSau%2Ccpp-btree%2CPythonRacingGame%2CDDos%2CSplit_n_join_console%2Cdemo1%2Celu%2Chelloworld%2Csnack-game-c-%2Cfriendshipday-c%2Cportscanner%2Cshopping-cart%2Cptuw%2Cweek2_1412286%2CgoogleAPI%2C1412126_1412131_1412286_GoogleAPI%2Cpublic-api%2CBook_motor_system%2CTikTakToe%2CDACK_GAME%2CDACK_GAME_shooter%2Cbmpl-csnd%2Cbeginner-wordpress%2Csocta%2Cbmpl-wordpress%2Ci3-config%2Ci3-config-part2%2CBlockChain%2Cmy-workspace-packages%2Cdnlinh-my-blog%2Cvim-dotfile-env%2Cmycv%2Cdotfile%2Cthefullsnack-blog%2Cjoker-dev-blog"></picture> |
+
 ## Open source
 
 I maintain the [FreePeak](https://github.com/FreePeak) organization. Most
