@@ -51,7 +51,7 @@ counts are refreshed daily by a GitHub Actions workflow.
 Merged pull requests into projects I use. These are small changes to
 repositories other people maintain; the star counts are theirs.
 
-#### [`diegosouzapw/OmniRoute`](https://github.com/diegosouzapw/OmniRoute) — ★ 93,170
+#### [`diegosouzapw/OmniRoute`](https://github.com/diegosouzapw/OmniRoute) — ★ 93,371
 
 - [#8439 — read `INITIAL_PASSWORD` during setup](https://github.com/diegosouzapw/OmniRoute/pull/8439)
 - [#10980 — surface a bare upstream close as `response.failed`](https://github.com/diegosouzapw/OmniRoute/pull/10980)
@@ -60,15 +60,15 @@ repositories other people maintain; the star counts are theirs.
 - [#11214 — floor the muse-spark output budget to prevent empty-content 502s](https://github.com/diegosouzapw/OmniRoute/pull/11214)
 - [#11274 — clamp `reasoning_effort` to each model's declared vocabulary](https://github.com/diegosouzapw/OmniRoute/pull/11274)
 
-#### [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers) — ★ 98,983
+#### [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers) — ★ 99,015
 
 - [#355 — add a multi-database MCP server to the catalog](https://github.com/punkpeye/awesome-mcp-servers/pull/355)
 
-#### [`pulumi/pulumi`](https://github.com/pulumi/pulumi) — ★ 25,997
+#### [`pulumi/pulumi`](https://github.com/pulumi/pulumi) — ★ 25,992
 
 - [#24775 — the Go SDK marshals analyzer config schemas](https://github.com/pulumi/pulumi/pull/24775)
 
-#### [`pterm/pterm`](https://github.com/pterm/pterm) — ★ 5,571
+#### [`pterm/pterm`](https://github.com/pterm/pterm) — ★ 5,572
 
 - [#811 — wrap long lines before the area is redrawn](https://github.com/pterm/pterm/pull/811)
 
